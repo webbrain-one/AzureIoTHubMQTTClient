@@ -6,6 +6,7 @@
 #define PIOMQTTAZUREIOTHUB_AZUREIOTHUBMQTT_H
 
 #include <Arduino.h>
+#include "NtpClientLib.h"
 #include "PubSubClient.h"
 #include <ArduinoJson.h>
 #undef min
@@ -23,8 +24,6 @@
 #else
 #define DEBUGLOG(...)
 #endif
-
-#include "NtpClientLib.h"
 
 #define MAX_JSON_OBJECT_SIZE 20
 #define NTP_DEFAULT_HOST     DEFAULT_NTP_SERVER //"time.nist.gov"//"pool.ntp.org"
